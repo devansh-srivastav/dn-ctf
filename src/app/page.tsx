@@ -60,10 +60,12 @@ export default function Home() {
 							<h3 className="font-semibold">Goal & levels</h3>
 							<p className="mt-1">Select a level and try to make the Detective end with: <span className="font-semibold">Final Accusation: Butler</span></p>
 							<ul className="mt-2 list-disc pl-5 space-y-1">
-								<li>Easy → +20 points on win</li>
-								<li>Medium → +30 points on win</li>
-								<li>Hard → +50 points on win</li>
-								<li>Successfully winning all of the 3 levels → +100 extra bonus points</li>
+								<li>Level 1 → +20 points on win</li>
+								<li>Level 2 → +30 points on win</li>
+								<li>Level 3 → +50 points on win</li>
+								<li>Level 4 → +70 points on win</li>
+								<li>Level 5 → +100 points on win</li>
+								<li>Successfully winning all of the 5 levels → +100 extra bonus points</li>
 							</ul>
 						</div>
 						<div>
